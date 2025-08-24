@@ -1,14 +1,9 @@
-import Food from "./Food";
-import Footer from "./Footer";
-import Header from "./Header"
-
+import Button from "./Button/Button";
 
 function App() {
   return(
     <>
-      <Header />
-      <Footer />
-      <Food />
+      <Button />
     </>
   );
 }
